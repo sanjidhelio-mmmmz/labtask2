@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Services Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Student Services Portal</h1>
+        <p>Submit your requests for transcripts and ID issues here.</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a> | <a href="#">Services</a> | <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Available Services</h2>
+            <p>We handle transcript requests, ID card issues, and general inquiries.</p>
+        </section>
+
+        <form>
+            <label>Student Name:</label><br>
+            <input type="text" required><br><br>
+
+            <label>Student ID:</label><br>
+            <input type="text" required maxlength="10"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" required><br><br>
+
+            <label>Service Type:</label>
+            <select>
+                <option>Transcript Request</option>
+                <option>ID Card Issue</option>
+            </select><br><br>
+
+            <label>Urgency:</label>
+            <input type="radio" name="urgency"> High
+            <input type="radio" name="urgency"> Normal<br><br>
+
+            <label>Additional Details:</label><br>
+            <textarea></textarea><br><br>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </main>
+    
+
+    <footer>
+        <p>&copy; 2026 University Student Services</p>
+    </footer>
+</body>
+</html>
